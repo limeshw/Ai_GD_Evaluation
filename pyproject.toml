@@ -1,0 +1,31 @@
+[project]
+name = "gd-modules-version-1"
+version = "0.1.0"
+description = "Small proof-of-concept for diarization + Whisper alignment"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "torch",
+  "pyannote.audio",
+  "openai-whisper",
+  "python-dotenv",
+  "streamlit",
+  "spacy",
+  "sentence-transformers",
+  "scikit-learn",
+  "lexicalrichness",
+  "librosa>=0.11.0",
+  "praat-parselmouth>=0.4.7",
+  "torchvision",
+  "torchaudio",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+torchvision = { index = "pytorch-cu126" }
+torchaudio = { index = "pytorch-cu126" }
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
